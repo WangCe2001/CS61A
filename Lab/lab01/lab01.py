@@ -8,8 +8,10 @@ def digit(n, k):
     >>> digit(3579, 10)
     0
     """
-    return ____
-
+    for __ in range(k):
+        n //= 10
+    return n % 10
+print(digit(3579, 2))
 
 def middle(a, b, c):
     """Return the number among a, b, and c that is not the smallest or largest.
@@ -26,8 +28,15 @@ def middle(a, b, c):
     >>> middle(30, 5, 40)
     30
     """
-    return ____
 
+    if a < b < c or c < b < a:
+        return b
+    elif b < a < c or c < a < b:
+        return c
+    else:
+        return c
+    return False
+print(middle(3, 5, 10))
 
 def falling(n, k):
     """Compute the falling factorial of n to depth k.
@@ -42,6 +51,8 @@ def falling(n, k):
     1
     """
     "*** YOUR CODE HERE ***"
+    for i in range(k):
+        sum = n * 
 
 
 def divisible_by_k(n, k):
